@@ -1,0 +1,6 @@
+{
+  "name": "Tech Fundamentals Quiz",
+  "description": "A comprehensive quiz covering Number Systems, Conversions, AR/VR, IoT, Cloud Computing, and Blockchain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
